@@ -240,6 +240,8 @@ footer a:hover { color: #fff; }
 .article .prose p { font-size: 19px; font-weight: 300; line-height: 1.75; margin-bottom: 22px; }
 .article .prose a { color: var(--red); border-bottom: 1px solid rgba(234,0,41,.35); }
 .article .prose a:hover { border-bottom-color: var(--red); }
+.article .prose a.btn-red { color: #fff; border-bottom: 0; }
+.article .prose a.btn-red:hover { color: #fff; }
 .article blockquote { border-left: 4px solid var(--red); padding: 4px 0 4px 24px; margin: 30px 0; font: 400 21px/1.5 var(--sans); }
 .article .docs { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 36px 0; }
 .article .docs figure { border: 1px solid var(--line); background: #fff; }

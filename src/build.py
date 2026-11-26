@@ -146,7 +146,7 @@ def head(lang, name):
 
 
 # Páginas em /en/ ficam um nível abaixo: arquivos comuns (imagens, CSS, ícones) ganham "../".
-ASSET_RE = re.compile(r"""((?:src|href|srcset)=["']|url\(["']?)(?=img/|site\.css|favicon\.png|apple-touch-icon\.png|m-symbol\.svg|opengraph\.jpg)""")
+ASSET_RE = re.compile(r"""((?:src|href|srcset)=["']|url\(["']?)(?=img/|docs/|site\.css|favicon\.png|apple-touch-icon\.png|m-symbol\.svg|opengraph\.jpg)""")
 
 for lang, folder, out in (("pt", SRC / "pages", OUT), ("en", SRC / "pages" / "en", OUT / "en")):
     out.mkdir(exist_ok=True)
